@@ -2,4 +2,3 @@
 
 - Learning Python (i barely know what i'm doing)
 - Music addiction
-- webpage: [RandomWebGuy.carrd.co](https://randomwebguy.carrd.co/) (i'm broke)
